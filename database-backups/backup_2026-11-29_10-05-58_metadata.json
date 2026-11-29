@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-11-29_10-05-58",
+  "iso_timestamp": "2026-11-29T10:05:58Z",
+  "source_database": "sponsorship-db",
+  "backup_files": ["backup_2026-11-29_10-05-58.sql.gz"],
+  "created_by": "github-actions",
+  "workflow_run": "46250608665",
+  "organization": "jpucic00"
+}
